@@ -83,8 +83,8 @@
 - Scatter plot (latitude vs longitude with price)
 
 # 📸 Project Screenshots
-![image alt]()
-![image alt]()
+![image alt](https://github.com/Sankesh12/House-Price-Prediction/blob/main/house5.png)
+![image alt](https://github.com/Sankesh12/House-Price-Prediction/blob/main/house6.png)
 
 # 📈 Model Evaluation
 
